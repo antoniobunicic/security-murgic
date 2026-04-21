@@ -1,0 +1,69 @@
+---
+const services = [
+  {
+    title: "Procjena sigurnosnih rizika",
+    description:
+      "Sustavna analiza ranjivosti objekta, operativnih procesa i okruženja. Konkretan izvještaj s prioritetima.",
+  },
+  {
+    title: "Izrada sigurnosnih protokola",
+    description:
+      "Standardizirani postupci za prijem gostiju, kontrolu pristupa, rukovanje incidentima i internu komunikaciju.",
+  },
+  {
+    title: "Edukacija osoblja",
+    description:
+      "Praktični treninzi recepcije, voditelja smjena i tehničkog osoblja — od prevencije do reakcije.",
+  },
+  {
+    title: "Krizni management",
+    description:
+      "Plan kontinuiteta poslovanja, eskalacijski lanci i reakcija na ozbiljne incidente bez improvizacije.",
+  },
+  {
+    title: "Usklađenost s regulativom",
+    description:
+      "Provjera usklađenosti sa zakonskim okvirom i internim politikama — od zaštite podataka do fizičke sigurnosti.",
+  },
+  {
+    title: "Vanjski menadžer sigurnosti",
+    description:
+      "Kontinuirano vođenje sigurnosne funkcije bez troška internog odjela. Mjesečni nadzor i izvještavanje.",
+  },
+];
+---
+
+<section id="usluge" class="section border-b hairline">
+  <div class="container-x">
+    <div class="grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <p class="eyebrow">Usluge</p>
+        <h2 class="section-title mt-4">
+          Konkretne intervencije, ne generička rješenja.
+        </h2>
+        <p class="mt-6 max-w-md text-[color:var(--color-muted)]">
+          Svaki angažman počinje analizom stanja i završava mjerljivim smanjenjem izloženosti rizicima.
+        </p>
+      </div>
+
+      <ul class="md:col-span-8 grid gap-px bg-[color:var(--color-border)] sm:grid-cols-2">
+        {services.map((service) => (
+          <li class="group bg-[color:var(--color-bg)] p-6 transition-colors hover:bg-[color:var(--color-surface)]">
+            <div class="flex items-start gap-3">
+              <span
+                class="mt-2 inline-block h-1.5 w-1.5 shrink-0 bg-[color:var(--color-accent)]"
+                aria-hidden="true"
+              ></span>
+              <div>
+                <h3 class="text-base font-medium text-[color:var(--color-text)]">{service.title}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-[color:var(--color-muted)]">
+                  {service.description}
+                </p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,97 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  ogImage?: string;
+}
+
+const {
+  title = "Krešo Murgić — Korporativna sigurnost u turizmu",
+  description = "Vanjski menadžer korporativne sigurnosti za hotele, resorts, kampove i luksuzne vile. Procjena rizika, sigurnosni protokoli, krizni management i usklađenost s regulativom.",
+  canonical,
+  ogImage = "/og-image.jpg",
+} = Astro.props;
+
+const siteUrl = Astro.site?.toString().replace(/\/$/, "") ?? "";
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site ?? "https://kresomurgic.hr").toString();
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Krešo Murgić — Korporativna sigurnost",
+  description,
+  url: siteUrl || canonicalUrl,
+  areaServed: { "@type": "Country", name: "Hrvatska" },
+  serviceType: "Corporate Security Management for Tourism",
+  provider: {
+    "@type": "Person",
+    name: "Krešo Murgić",
+    jobTitle: "Konzultant za korporativnu sigurnost",
+  },
+  knowsAbout: [
+    "Korporativna sigurnost",
+    "Sigurnost hotela",
+    "Procjena rizika u turizmu",
+    "Krizni management",
+    "Sigurnosni protokoli",
+  ],
+};
+---
+
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Krešo Murgić" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="hr_HR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={new URL(ogImage, Astro.site ?? "https://kresomurgic.hr").toString()} />
+    <meta property="og:site_name" content="Krešo Murgić" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
+    />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-black"
+    >
+      Preskoči na sadržaj
+    </a>
+    <slot />
+  </body>
+</html>

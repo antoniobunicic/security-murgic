@@ -1,0 +1,50 @@
+---
+const steps = [
+  {
+    n: "01",
+    title: "Analiza postojećeg stanja",
+    description:
+      "Obilazak objekta, intervju s ključnim ljudima i pregled postojeće dokumentacije. Bez prejudiciranja.",
+  },
+  {
+    n: "02",
+    title: "Procjena rizika",
+    description:
+      "Strukturirani izvještaj s rangiranim rizicima, kvantifikacijom izloženosti i preporukama prema prioritetu.",
+  },
+  {
+    n: "03",
+    title: "Implementacija sigurnosnih mjera",
+    description:
+      "Uvođenje protokola, treninzi osoblja i koordinacija s tehničkim partnerima — uvijek s minimalnim utjecajem na goste.",
+  },
+  {
+    n: "04",
+    title: "Kontinuirani nadzor i optimizacija",
+    description:
+      "Periodički auditi, ažuriranje protokola i reakcija na promjene rizika — interne ili vanjske.",
+  },
+];
+---
+
+<section id="proces" class="section border-b hairline">
+  <div class="container-x">
+    <div class="max-w-2xl">
+      <p class="eyebrow">Proces</p>
+      <h2 class="section-title mt-4">Struktura koja gradi povjerenje.</h2>
+      <p class="mt-6 text-[color:var(--color-muted)]">
+        Svaka faza ima jasan ishod i dokument. Bez improvizacije i bez nepoznanica u trošku.
+      </p>
+    </div>
+
+    <ol class="mt-14 grid gap-px bg-[color:var(--color-border)] sm:grid-cols-2 lg:grid-cols-4">
+      {steps.map((step) => (
+        <li class="bg-[color:var(--color-bg)] p-6">
+          <span class="heading-display text-3xl text-[color:var(--color-accent)]">{step.n}</span>
+          <h3 class="mt-4 text-base font-medium text-[color:var(--color-text)]">{step.title}</h3>
+          <p class="mt-3 text-sm leading-relaxed text-[color:var(--color-muted)]">{step.description}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

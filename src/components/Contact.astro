@@ -1,0 +1,115 @@
+---
+---
+
+<section id="kontakt" class="section border-b hairline">
+  <div class="container-x">
+    <div class="grid gap-12 md:grid-cols-12 md:gap-16">
+      <div class="md:col-span-5">
+        <p class="eyebrow">Kontakt</p>
+        <h2 class="section-title mt-4">
+          Zatražite sigurnosni audit.
+        </h2>
+        <p class="mt-6 text-[color:var(--color-muted)]">
+          Kratak razgovor, jasan opseg, konkretan prijedlog. Sva komunikacija tretira se kao povjerljiva.
+        </p>
+
+        <dl class="mt-10 space-y-6 text-sm">
+          <div>
+            <dt class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Email</dt>
+            <dd class="mt-1">
+              <a href="mailto:kontakt@kresomurgic.hr" class="text-[color:var(--color-text)] hover:text-[color:var(--color-accent)]">
+                kontakt@kresomurgic.hr
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Područje rada</dt>
+            <dd class="mt-1 text-[color:var(--color-text)]">Hrvatska i regija</dd>
+          </div>
+          <div>
+            <dt class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">LinkedIn</dt>
+            <dd class="mt-1">
+              <a
+                href="https://www.linkedin.com/"
+                rel="noopener noreferrer me"
+                target="_blank"
+                class="text-[color:var(--color-text)] hover:text-[color:var(--color-accent)]"
+              >
+                Profil →
+              </a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="md:col-span-7">
+        <form
+          name="contact"
+          method="POST"
+          action="/hvala"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          class="border hairline bg-[color:var(--color-surface)] p-6 sm:p-8"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="hidden">
+            <label>Ne ispunjavajte: <input name="bot-field" /></label>
+          </p>
+
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="block">
+              <span class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Ime i prezime</span>
+              <input
+                type="text"
+                name="name"
+                required
+                autocomplete="name"
+                class="mt-2 block w-full border-0 border-b border-[color:var(--color-border-strong)] bg-transparent px-0 py-2 text-[color:var(--color-text)] focus:border-[color:var(--color-accent)] focus:outline-none focus:ring-0"
+              />
+            </label>
+            <label class="block">
+              <span class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Tvrtka</span>
+              <input
+                type="text"
+                name="company"
+                autocomplete="organization"
+                class="mt-2 block w-full border-0 border-b border-[color:var(--color-border-strong)] bg-transparent px-0 py-2 text-[color:var(--color-text)] focus:border-[color:var(--color-accent)] focus:outline-none focus:ring-0"
+              />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Email</span>
+              <input
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+                class="mt-2 block w-full border-0 border-b border-[color:var(--color-border-strong)] bg-transparent px-0 py-2 text-[color:var(--color-text)] focus:border-[color:var(--color-accent)] focus:outline-none focus:ring-0"
+              />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Poruka</span>
+              <textarea
+                name="message"
+                rows="5"
+                required
+                class="mt-2 block w-full resize-none border-0 border-b border-[color:var(--color-border-strong)] bg-transparent px-0 py-2 text-[color:var(--color-text)] focus:border-[color:var(--color-accent)] focus:outline-none focus:ring-0"
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p class="text-xs text-[color:var(--color-subtle)]">
+              Slanjem prihvaćate povjerljivu obradu vaših podataka isključivo za potrebe kontakta.
+            </p>
+            <button type="submit" class="btn btn-primary">
+              Pošaljite upit
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

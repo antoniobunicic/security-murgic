@@ -1,0 +1,29 @@
+---
+const points = [
+  {
+    label: "Diskrecija",
+    detail: "Svi razgovori i dokumentacija pod NDA-om. Reference dostupne na zahtjev nakon inicijalnog razgovora.",
+  },
+  {
+    label: "Neovisnost",
+    detail: "Bez provizija od dobavljača sigurnosne opreme. Preporuke isključivo u interesu klijenta.",
+  },
+  {
+    label: "Mjerljivost",
+    detail: "Svaki angažman ima definirane KPI-eve i kvartalni izvještaj o smanjenju izloženosti.",
+  },
+];
+---
+
+<section class="section border-b hairline bg-[color:var(--color-surface)]/40">
+  <div class="container-x">
+    <div class="grid gap-px bg-[color:var(--color-border)] md:grid-cols-3">
+      {points.map((point) => (
+        <div class="bg-[color:var(--color-bg)] p-8">
+          <p class="text-xs uppercase tracking-widest text-[color:var(--color-accent)]">{point.label}</p>
+          <p class="mt-4 text-[color:var(--color-text)]">{point.detail}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

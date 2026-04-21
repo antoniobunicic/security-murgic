@@ -1,0 +1,47 @@
+---
+const credentials = [
+  "Iskustvo u korporativnoj sigurnosti i sigurnosti objekata",
+  "Rad s međunarodnim hotelskim brendovima i privatnim klijentima",
+  "Specijalizacija za sezonska turistička okruženja visoke kompleksnosti",
+  "Diskretan pristup — bez uplitanja u doživljaj gosta",
+];
+---
+
+<section id="o-meni" class="section border-b hairline">
+  <div class="container-x">
+    <div class="grid gap-12 md:grid-cols-12 md:gap-16">
+      <div class="md:col-span-5">
+        <p class="eyebrow">O meni</p>
+        <h2 class="section-title mt-4">Krešo Murgić</h2>
+        <p class="mt-6 text-[color:var(--color-muted)]">
+          Više od dva desetljeća rada u korporativnoj sigurnosti, s fokusom na turistički sektor i okruženja u
+          kojima se sigurnost mora osjetiti — ali nikada ne smije ometati.
+        </p>
+        <p class="mt-4 text-[color:var(--color-muted)]">
+          Pristup je sustavan, mjerljiv i diskretan. Klijent dobiva razinu kontrole kakvu obično imaju samo
+          velike korporacije s internim odjelom sigurnosti.
+        </p>
+      </div>
+
+      <div class="md:col-span-7">
+        <div class="border hairline bg-[color:var(--color-surface)] p-8">
+          <p class="text-xs uppercase tracking-widest text-[color:var(--color-subtle)]">Pristup</p>
+          <blockquote class="heading-display mt-4 text-2xl text-[color:var(--color-text)]">
+            “Najbolja sigurnost je ona koju gost ne primijeti, a vlasnik osjeti u svakom kvartalu.”
+          </blockquote>
+
+          <ul class="mt-8 grid gap-3">
+            {credentials.map((item) => (
+              <li class="flex items-start gap-3 text-sm text-[color:var(--color-muted)]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mt-1 shrink-0 text-[color:var(--color-accent)]" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+---
+const audience = [
+  {
+    title: "Hoteli i resorts",
+    detail: "Od urbanih hotela do velikih resort kompleksa s tisućama gostiju u sezoni.",
+  },
+  {
+    title: "Kampovi",
+    detail: "Otvoreni objekti s kompleksnim perimetrima i visokim sezonskim opterećenjem.",
+  },
+  {
+    title: "Luksuzne vile",
+    detail: "Privatni objekti s visokim profilom gostiju i potrebom za apsolutnom diskrecijom.",
+  },
+  {
+    title: "Turističke agencije",
+    detail: "Operatori odgovorni za grupe, prijevoz i koordinaciju partnera u više objekata.",
+  },
+];
+---
+
+<section id="klijenti" class="section border-b hairline">
+  <div class="container-x">
+    <div class="max-w-2xl">
+      <p class="eyebrow">Za koga radim</p>
+      <h2 class="section-title mt-4">
+        Sigurnosni standard koji odgovara razini vašeg gosta.
+      </h2>
+    </div>
+
+    <div class="mt-12 grid gap-px bg-[color:var(--color-border)] sm:grid-cols-2 lg:grid-cols-4">
+      {audience.map((item) => (
+        <article class="bg-[color:var(--color-bg)] p-6">
+          <h3 class="heading-display text-xl text-[color:var(--color-text)]">{item.title}</h3>
+          <p class="mt-3 text-sm leading-relaxed text-[color:var(--color-muted)]">{item.detail}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
