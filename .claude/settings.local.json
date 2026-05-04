@@ -2,7 +2,21 @@
   "permissions": {
     "allow": [
       "Bash(npm install *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(mkdir -p /tmp/cmss_docx)",
+      "Bash(unzip -o /Users/antoniobunicic/IdeaProjects/EstiaPayments/security-murgic/cmss.docx -d /tmp/cmss_docx)",
+      "Read(//tmp/cmss_docx/**)",
+      "Bash(python3 *)",
+      "Bash(magick -density 600 CMSS_logo_2026.pdf[0] -trim -background none -alpha set public/cmss-logo.png)",
+      "Bash(magick -density 300 CMSS_logo_2026.pdf[0] -trim -background none -resize 800x800 public/cmss-logo-sm.png)",
+      "Bash(sips -s format png --resampleWidth 1600 CMSS_logo_2026.pdf --out public/cmss-logo.png)",
+      "Bash(magick public/cmss-logo.png -fuzz 8% -trim +repage public/cmss-logo-trimmed.png)",
+      "Bash(magick public/cmss-logo-trimmed.png -resize x200 public/cmss-logo.png)",
+      "Bash(rm public/cmss-logo-trimmed.png)",
+      "Bash(magick public/cmss-logo.png -resize x80 public/cmss-mark.png)",
+      "Bash(grep -oE '#[0-9a-fA-F]{3,8}|rgb\\\\\\([^\\)]+\\\\\\)|fill=\"[^\"]+\"|stop-color=\"[^\"]+\"' /Users/antoniobunicic/IdeaProjects/EstiaPayments/security-murgic/public/CMSS_logo_2026.svg)",
+      "Bash(grep -oE '\\(fill|stroke\\)[:=][\" ]?#?[0-9a-fA-F]{3,8}|rgb\\\\\\([^\\)]+\\\\\\)' /Users/antoniobunicic/IdeaProjects/EstiaPayments/security-murgic/public/BW_logo_CMSS_logo_2026.svg)",
+      "Bash(grep -oE '[0-9.-]+\\\\\\)\"$')"
     ]
   }
 }

@@ -1,0 +1,62 @@
+---
+const models = [
+  {
+    tag: "Model A",
+    title: "Pružatelj usluga upravljanja sigurnošću",
+    summary:
+      "Tvrtka eksternalizira cjelokupne sigurnosne operacije i u CMSS-u dobiva vanjski sigurnosni odjel.",
+    points: [
+      "Odgovor na incidente i 24/7 eskalacijski lanac",
+      "Nadzor sigurnosti i operativni izvještaji",
+      "Upravljanje usklađenošću i internim politikama",
+      "Korporativne istrage i sigurnosno savjetovanje",
+    ],
+  },
+  {
+    tag: "Model B",
+    title: "Savjetovanje i nadzor u području sigurnosti",
+    summary:
+      "Stručnost i smjernice za organizacije koje žele samostalno graditi sigurnosnu funkciju, uz vanjski nadzor.",
+    points: [
+      "Sigurnosna strategija i procjena rizika",
+      "Razvoj i revizija sigurnosnog programa",
+      "Usklađenost s međunarodnim standardima",
+      "Mentorstvo i obuka internog tima",
+    ],
+  },
+];
+---
+
+<section id="modeli" class="section border-b hairline bg-[color:var(--color-surface)]/40">
+  <div class="container-x">
+    <div class="max-w-2xl">
+      <p class="eyebrow">Oblici suradnje</p>
+      <h2 class="section-title mt-4 whitespace-nowrap">2 oblika suradnje s CMSS-om</h2>
+      <p class="mt-6 text-[color:var(--color-muted)]">
+        Bez obzira na zrelost vaše sigurnosne funkcije, oblik suradnje prilagođava se vašoj
+        organizacijskoj strukturi i razini rizika koji nosite.
+      </p>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-[color:var(--color-border)] md:grid-cols-2">
+      {models.map((model) => (
+        <article class="bg-[color:var(--color-bg)] p-8 sm:p-10">
+          <p class="text-xs uppercase tracking-widest text-[color:var(--color-accent)]">{model.tag}</p>
+          <h3 class="heading-display mt-3 text-2xl text-[color:var(--color-text)]">{model.title}</h3>
+          <p class="mt-4 text-sm leading-relaxed text-[color:var(--color-muted)]">{model.summary}</p>
+
+          <ul class="mt-6 grid gap-3 border-t hairline pt-6">
+            {model.points.map((point) => (
+              <li class="flex items-start gap-3 text-sm text-[color:var(--color-text)]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mt-1 shrink-0 text-[color:var(--color-accent)]" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

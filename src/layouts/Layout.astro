@@ -9,8 +9,8 @@ interface Props {
 }
 
 const {
-  title = "Krešo Murgić — Korporativna sigurnost u turizmu",
-  description = "Vanjski menadžer korporativne sigurnosti za hotele, resorts, kampove i luksuzne vile. Procjena rizika, sigurnosni protokoli, krizni management i usklađenost s regulativom.",
+  title = "CMSS — Korporativna sigurnost u turizmu | Krešo Murgić",
+  description = "CMSS (Corporate Management Security Solution) — vanjski menadžer korporativne sigurnosti za hotele, resorte, kampove i luksuzne vile. Procjena rizika, sigurnosni protokoli, krizni management i usklađenost s regulativom.",
   canonical,
   ogImage = "/og-image.jpg",
 } = Astro.props;
@@ -21,15 +21,21 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site ?? "htt
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Krešo Murgić — Korporativna sigurnost",
+  name: "CMSS — Corporate Management Security Solution",
+  alternateName: "Krešimir Murgić — Korporativna sigurnost",
   description,
   url: siteUrl || canonicalUrl,
   areaServed: { "@type": "Country", name: "Hrvatska" },
   serviceType: "Corporate Security Management for Tourism",
+  founder: {
+    "@type": "Person",
+    name: "Krešimir Murgić",
+    jobTitle: "Certificirani manager korporativne sigurnosti",
+  },
   provider: {
     "@type": "Person",
-    name: "Krešo Murgić",
-    jobTitle: "Konzultant za korporativnu sigurnost",
+    name: "Krešimir Murgić",
+    jobTitle: "Certificirani manager korporativne sigurnosti",
   },
   knowsAbout: [
     "Korporativna sigurnost",
@@ -71,19 +77,7 @@ const jsonLd = {
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
-    />
-
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
     <a

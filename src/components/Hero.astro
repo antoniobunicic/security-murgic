@@ -1,15 +1,21 @@
 ---
+import heroBg from "../assets/hero.png";
 ---
 
 <section class="relative overflow-hidden border-b hairline">
-  <div class="absolute inset-0 grid-bg opacity-60" aria-hidden="true"></div>
+  <div
+    class="absolute inset-0 bg-cover bg-no-repeat"
+    style={`background-image: url(${heroBg.src}); background-position: center bottom;`}
+    aria-hidden="true"
+  ></div>
+  <div class="absolute inset-0 bg-[color:var(--color-bg)]/60" aria-hidden="true"></div>
   <div
     class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[color:var(--color-bg)]"
     aria-hidden="true"
   ></div>
 
   <div class="container-x relative pt-24 pb-24 sm:pt-32 sm:pb-32 md:pt-40 md:pb-40">
-    <p class="eyebrow fade-in">Vanjski menadžer korporativne sigurnosti</p>
+    <p class="eyebrow fade-in">CMSS — Corporate Management Security Solution</p>
 
     <h1
       class="heading-display mt-6 max-w-4xl text-4xl sm:text-5xl md:text-6xl lg:text-7xl fade-in"
@@ -23,8 +29,8 @@
       class="mt-8 max-w-2xl text-base sm:text-lg leading-relaxed text-[color:var(--color-muted)] fade-in"
       style="animation-delay: 160ms;"
     >
-      Identificiramo sigurnosne rizike prije nego postanu problem. Diskretno, sustavno i prilagođeno
-      hotelima, resortima i premium turističkim sustavima.
+      Identificiramo rizike prije nego što postanu problem — diskretno, sustavno i
+      prilagođeno hotelima, resortima i premium turističkim sustavima.
     </p>
 
     <div class="mt-10 flex flex-wrap items-center gap-3 fade-in" style="animation-delay: 240ms;">
@@ -55,5 +61,26 @@
         <dd class="mt-2 heading-display text-2xl text-[color:var(--color-text)]">Korporativni</dd>
       </div>
     </dl>
+  </div>
+</section>
+
+<section class="border-b hairline bg-[color:var(--color-surface)]/50">
+  <div class="container-x py-16 sm:py-20">
+    <div class="grid gap-10 md:grid-cols-12 md:items-start">
+      <div class="md:col-span-4">
+        <p class="eyebrow">Realnost</p>
+      </div>
+      <div class="md:col-span-8">
+        <p class="heading-display text-2xl sm:text-3xl text-[color:var(--color-text)] leading-snug">
+          Pomisao da postanete žrtva nekog oblika napada djeluje nezamislivo —
+          <span class="text-[color:var(--color-muted)]">do trenutka kad se to dogodi.</span>
+        </p>
+        <p class="mt-6 max-w-3xl text-[color:var(--color-muted)]">
+          Živimo u vremenu neizvjesnosti u kojem nema garancija. Učinkovito upravljanje sigurnošću u
+          najvećoj mjeri osigurava da do incidenta uopće ne dođe — i izbjegava materijalnu štetu,
+          operativni zastoj i, ono najteže, gubitak povjerenja gostiju i tržišta.
+        </p>
+      </div>
+    </div>
   </div>
 </section>

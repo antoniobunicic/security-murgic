@@ -3,18 +3,36 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="border-t hairline">
-  <div class="container-x flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
-    <div class="flex items-center gap-2 text-sm">
-      <span class="inline-block h-2 w-2 bg-[color:var(--color-accent)]" aria-hidden="true"></span>
-      <span class="text-[color:var(--color-muted)]">© {year} Krešo Murgić. Sva prava pridržana.</span>
+  <div class="container-x flex flex-col gap-8 py-12 md:flex-row md:items-start md:justify-between">
+    <div class="max-w-md">
+      <p class="mt-5 text-sm leading-relaxed text-[color:var(--color-muted)]">
+        CMSS — Corporate Management Security Solution. Specijalizirano savjetovanje u korporativnoj
+        sigurnosti, turizmu i upravljanju događajima.
+      </p>
+      <p class="mt-4 text-sm text-[color:var(--color-muted)]">
+        Osnivač: <span class="text-[color:var(--color-text)]">Krešimir Murgić</span>
+      </p>
     </div>
+
     <nav aria-label="Footer">
-      <ul class="flex flex-wrap items-center gap-6 text-sm text-[color:var(--color-muted)]">
+      <ul class="grid grid-cols-2 gap-x-10 gap-y-3 text-sm text-[color:var(--color-muted)] sm:grid-cols-3">
         <li><a href="#usluge" class="hover:text-[color:var(--color-text)]">Usluge</a></li>
+        <li><a href="#modeli" class="hover:text-[color:var(--color-text)]">Modeli</a></li>
+        <li><a href="#rjesenja" class="hover:text-[color:var(--color-text)]">Rješenja</a></li>
         <li><a href="#proces" class="hover:text-[color:var(--color-text)]">Proces</a></li>
-        <li><a href="#o-meni" class="hover:text-[color:var(--color-text)]">O meni</a></li>
+        <li><a href="#o-meni" class="hover:text-[color:var(--color-text)]">O nama</a></li>
         <li><a href="#kontakt" class="hover:text-[color:var(--color-text)]">Kontakt</a></li>
       </ul>
     </nav>
+  </div>
+
+  <div class="border-t hairline">
+    <div class="container-x flex flex-col gap-3 py-6 text-xs text-[color:var(--color-subtle)] sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 bg-[color:var(--color-accent)]" aria-hidden="true"></span>
+        <span>© {year} CMSS — Krešimir Murgić. Sva prava pridržana.</span>
+      </div>
+      <span>Hrvatska i regija</span>
+    </div>
   </div>
 </footer>
