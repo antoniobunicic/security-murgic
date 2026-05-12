@@ -16,7 +16,8 @@
       "Bash(magick public/cmss-logo.png -resize x80 public/cmss-mark.png)",
       "Bash(grep -oE '#[0-9a-fA-F]{3,8}|rgb\\\\\\([^\\)]+\\\\\\)|fill=\"[^\"]+\"|stop-color=\"[^\"]+\"' /Users/antoniobunicic/IdeaProjects/EstiaPayments/security-murgic/public/CMSS_logo_2026.svg)",
       "Bash(grep -oE '\\(fill|stroke\\)[:=][\" ]?#?[0-9a-fA-F]{3,8}|rgb\\\\\\([^\\)]+\\\\\\)' /Users/antoniobunicic/IdeaProjects/EstiaPayments/security-murgic/public/BW_logo_CMSS_logo_2026.svg)",
-      "Bash(grep -oE '[0-9.-]+\\\\\\)\"$')"
+      "Bash(grep -oE '[0-9.-]+\\\\\\)\"$')",
+      "Bash(git config *)"
     ]
   }
 }
